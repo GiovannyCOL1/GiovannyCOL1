@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">GiovannyDev</title><desc id="desc">Software, automation and digital experiences. Building useful things.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#17263B"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A8C3DC" stroke-opacity=".07"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="320" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="320" fill="url(#bg)"/><rect x="670" width="530" height="320" fill="url(#grid)"/>
+<circle cx="1080" cy="158" r="250" fill="none" stroke="#5EEAD4" stroke-opacity=".10" stroke-width="1.5"/><circle cx="1080" cy="158" r="210" fill="none" stroke="#5EEAD4" stroke-opacity=".13" stroke-width="1.5"/>
+<path d="M882 77 L958 34 L1034 77 L1034 164 L958 207 L882 164 Z M958 120 L1034 77 M958 120 L882 77 M958 120 V207" fill="none" stroke="#60A5FA" stroke-width="2" opacity=".30"/>
+<rect x="880" y="86" width="240" height="148" rx="18" fill="#122136" stroke="#38516C" stroke-width="1.5"/>
+<path d="M880 122H1120" stroke="#38516C"/><circle cx="903" cy="104" r="4" fill="#5EEAD4"/><circle cx="917" cy="104" r="4" fill="#64748B"/><circle cx="931" cy="104" r="4" fill="#64748B"/>
+<g fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M954 149l-22 18 22 18M1046 149l22 18-22 18M1013 142l-26 50"/></g>
+<rect x="62" y="50" width="44" height="44" rx="11" fill="#153A43" stroke="#38776E"/><text x="84" y="80" text-anchor="middle" fill="#99F6E4" font-family="Arial,sans-serif" font-size="22" font-weight="700">G</text>
+<text x="120" y="77" fill="#9CB0C7" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">GIOVANNYCOL1  /  DEVELOPER</text>
+<text x="60" y="168" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-2">Giovanny<tspan fill="#5EEAD4">Dev</tspan></text>
+<text x="63" y="216" fill="#C5D4E4" font-family="Arial,sans-serif" font-size="23">Software · Automatización · Experiencias digitales</text>
+<rect x="63" y="252" width="30" height="3" rx="1.5" fill="url(#accent)"/><text x="105" y="259" fill="#9CB0C7" font-family="Arial,sans-serif" font-size="15" letter-spacing="2.2">BUILDING USEFUL THINGS</text>
+</g></svg>
